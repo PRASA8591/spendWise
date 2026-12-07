@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Download SpendWise v2.0 - Personal Expense Tracker</title>
+    <title>SpendWise v2.0 — Take Control of Your Money</title>
     <link rel="icon" type="image/png" href="./logo.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
@@ -18,32 +18,38 @@
 <body class="text-slate-200 min-h-screen flex flex-col justify-between antialiased">
 
     <!-- Navbar -->
-    <nav class="border-b border-slate-800/80 bg-slate-950/50 backdrop-blur-md sticky top-0 z-10">
+    <nav class="border-b border-slate-800/80 bg-slate-950/60 backdrop-blur-md sticky top-0 z-10">
         <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
-            <div class="flex items-center gap-3">
+            <a href="#" class="flex items-center gap-3">
                 <img src="./logo.png" alt="SpendWise Logo" class="w-10 h-10 rounded-xl object-cover border border-emerald-500/30 shadow-md">
                 <span class="font-bold text-xl tracking-tight text-white">SpendWise</span>
+            </a>
+            <div class="flex items-center gap-2">
+                <span class="text-xs font-medium px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                    v2.0 • Android
+                </span>
             </div>
-            <span class="text-xs font-medium px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                Android App
-            </span>
         </div>
     </nav>
 
     <!-- Main Hero Section -->
     <main class="max-w-4xl mx-auto px-6 py-12 flex-grow flex flex-col items-center text-center">
-        
+
         <!-- App Icon -->
         <div class="w-28 h-28 rounded-3xl bg-gradient-to-br from-emerald-400/30 to-teal-600/30 p-1 shadow-2xl shadow-emerald-500/20 mb-6">
             <img src="./logo.png" alt="SpendWise v2.0 App Icon" class="w-full h-full rounded-[20px] object-cover">
         </div>
 
-        <h1 class="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-4">
+        <h1 class="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-2">
             SpendWise <span class="text-emerald-400">v2.0</span>
         </h1>
-        
-        <p class="text-slate-400 max-w-lg text-base sm:text-lg mb-8 leading-relaxed">
-            Track your daily expenses, manage budgets effortlessly, and take full control of your personal finances right from your Android device.
+
+        <p class="text-emerald-400/90 font-medium text-sm sm:text-base mb-4">
+            Take Control of Your Money
+        </p>
+
+        <p class="text-slate-400 max-w-xl text-base sm:text-lg mb-8 leading-relaxed">
+            Track expenses, manage multi-currency accounts and budgets, and detect financial alerts smartly on Android with offline-first reliability.
         </p>
 
         <!-- GitHub Cloud Download Button -->
@@ -56,13 +62,13 @@
             </a>
             <p class="text-xs text-slate-500 mt-3 flex items-center justify-center gap-2">
                 <i class="fa-solid fa-shield-halved text-emerald-500"></i>
-                GitHub Release • Android 7.0+
+                GitHub Release • <code class="text-slate-400">SpendWise-v2.0.apk</code> • Android 7.0+
             </p>
         </div>
 
         <!-- Download Toast Notification -->
-        <div id="toast" class="hidden mt-4 px-4 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm">
-            <i class="fa-solid fa-circle-check mr-2"></i>Downloading <strong>SpendWise-v2.0.apk</strong> (29.4 MB)...
+        <div id="toast" class="hidden mt-4 px-4 py-2.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm">
+            <i class="fa-solid fa-circle-check mr-2"></i>Starting download for <strong>SpendWise-v2.0.apk</strong> (29.4 MB)...
         </div>
 
         <!-- App Meta Info -->
@@ -88,18 +94,44 @@
                 How to Install
             </h2>
             <ol class="space-y-3 text-sm text-slate-400 list-decimal list-inside">
-                <li>Tap the <strong class="text-slate-200">Download APK</strong> button above to download <code class="text-emerald-400 bg-slate-950 px-1.5 py-0.5 rounded">SpendWise-v2.0.apk</code>.</li>
-                <li>Open your phone's <strong class="text-slate-200">Downloads</strong> folder or tap the notification once completed.</li>
-                <li>If prompted, allow <strong class="text-slate-200">"Install from Unknown Sources"</strong> in your browser/file manager settings.</li>
-                <li>Tap <strong class="text-slate-200">Install</strong> and open SpendWise.</li>
+                <li>Tap <strong class="text-slate-200">Download APK (29.4 MB)</strong> above to download <code class="text-emerald-400 bg-slate-950 px-1.5 py-0.5 rounded">SpendWise-v2.0.apk</code>.</li>
+                <li>Open your phone's <strong class="text-slate-200">Downloads</strong> folder or tap the download notification when complete.</li>
+                <li>If prompted, allow <strong class="text-slate-200">Install unknown apps</strong> for your browser or file manager.</li>
+                <li>Tap <strong class="text-slate-200">Install</strong> and open <strong class="text-slate-200">SpendWise</strong>.</li>
             </ol>
+        </div>
+
+        <!-- Developer / Support Info -->
+        <div class="w-full max-w-2xl mt-6 text-left bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6">
+            <h2 class="text-base font-semibold text-white mb-1 flex items-center gap-2">
+                <i class="fa-solid fa-code text-emerald-400"></i>
+                Developer Information
+            </h2>
+            <p class="text-sm text-slate-300 font-medium mb-4">Prasatek System Solutions</p>
+            <div class="flex flex-wrap gap-3 text-sm">
+                <a href="tel:0719323239"
+                   class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-950/80 hover:bg-slate-800 text-slate-200 border border-slate-800 transition">
+                    <i class="fa-solid fa-phone text-emerald-400"></i>
+                    <span>0719323239</span>
+                </a>
+                <a href="mailto:info@prasatek.lk"
+                   class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-950/80 hover:bg-slate-800 text-slate-200 border border-slate-800 transition">
+                    <i class="fa-solid fa-envelope text-emerald-400"></i>
+                    <span>info@prasatek.lk</span>
+                </a>
+                <a href="https://www.prasatek.lk" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-950/80 hover:bg-slate-800 text-slate-200 border border-slate-800 transition">
+                    <i class="fa-solid fa-globe text-emerald-400"></i>
+                    <span>www.prasatek.lk</span>
+                </a>
+            </div>
         </div>
 
     </main>
 
     <!-- Footer -->
     <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
-        &copy; 2026 SpendWise. All rights reserved.
+        &copy; 2026 SpendWise • Prasatek System Solutions. All rights reserved.
     </footer>
 
     <script>
